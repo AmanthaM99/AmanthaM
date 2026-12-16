@@ -1,5 +1,3 @@
-// EDIT THIS FILE to update your portfolio. Keep quotes and commas intact.
-// Empty optional URLs hide their links. Dates and publication statuses are explicit.
 window.PORTFOLIO = {
   name: 'Amantha Mawathage',
   role: 'Ph.D. student & Graduate Research Assistant',
@@ -9,7 +7,7 @@ window.PORTFOLIO = {
   github: 'https://github.com/AmanthaM99',
   linkedin: 'https://www.linkedin.com/in/amantha-mawathage',
   cvUrl: '', // Example: assets/Amantha-Mawathage-CV.pdf (upload a public CV first)
-  portrait: '', // Example: assets/portrait.jpg
+  portrait: '', AM_DPP.jpg
   headline: 'Understanding plasma. Advancing propulsion.',
   introduction: 'I study kinetic plasma physics and computational methods for electric propulsion. My work connects aerospace engineering with high-performance scientific computing.',
   about: 'I am a Ph.D. student and Graduate Research Assistant in Mechanical and Aerospace Engineering at the University of Virginia. My research focuses on computational plasma propulsion, including Vlasov and particle-in-cell methods, plasma instabilities, and parallel CPU/GPU simulations. Before UVA, I studied aeronautical engineering at the University of Moratuwa and worked across research, engineering education, aircraft design, and student engineering teams.',
